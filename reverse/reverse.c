@@ -1,6 +1,7 @@
 
 #include <stdio.h>
 #include <stdlib.h>
+#include <string.h>
 
 struct Node {
 	char *line;
@@ -28,6 +29,7 @@ int main (void) {
 			fprintf(stderr, "malloc failed \n");
 			exit(1);
 		}
+
 		if ((node->line = strdup(line)) == NULL) {
 			fprintf(stderr, "malloc failed \n");
 			free(node);
